@@ -1,0 +1,15 @@
+# ProxyAPI / OpenAI
+PROXY_API_KEY=your_api_key
+PROXY_API_BASE_URL=https://api.proxyapi.ru/openai/v1
+
+# LLM Модели
+DEFAULT_MODEL=gpt-4.1
+WHISPER_MODEL=whisper-1
+DALLE_MODEL=dall-e-3
+
+# Telegram Bot
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token
+
+# Logging
+LOG_LEVEL=INFO
+

@@ -1,0 +1,2 @@
+"""Тесты для INTERIOR VISION ASSISTANT"""
+

@@ -1,0 +1,7 @@
+openai
+python-dotenv
+Pillow
+requests
+pydantic
+python-telegram-bot
+

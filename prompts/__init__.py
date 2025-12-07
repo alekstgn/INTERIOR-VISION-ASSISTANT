@@ -1,0 +1,2 @@
+"""Промпты для INTERIOR VISION ASSISTANT"""
+
